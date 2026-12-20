@@ -4,17 +4,17 @@
     "url": "https://yoyo.dev/",
     "icon": "https://icons.duckduckgo.com/ip3/yoyo.dev.ico",
     "slug": "yoyo-dev",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.06%",
-    "uptimeYear": "99.80%",
-    "time": 853,
-    "timeDay": 490,
-    "timeWeek": 684,
-    "timeMonth": 855,
-    "timeYear": 861,
+    "status": "up",
+    "uptime": "99.86%",
+    "uptimeDay": "69.42%",
+    "uptimeWeek": "95.63%",
+    "uptimeMonth": "98.06%",
+    "uptimeYear": "99.72%",
+    "time": 852,
+    "timeDay": 589,
+    "timeWeek": 695,
+    "timeMonth": 853,
+    "timeYear": 860,
     "dailyMinutesDown": {
       "2026-01-16": 66,
       "2026-01-19": 106,
@@ -27,7 +27,8 @@
       "2026-04-14": 69,
       "2026-06-10": 151,
       "2026-11-26": 230,
-      "2026-12-05": 181
+      "2026-12-05": 181,
+      "2026-12-20": 440
     }
   }
 ]
